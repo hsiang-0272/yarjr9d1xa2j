@@ -1,0 +1,23 @@
+{
+ "name": "立山雪壁・能登",
+ "short_name": "立山能登",
+ "description": "私人行程，需要密碼才能打開",
+ "lang": "zh-Hant",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#FAF7F1",
+ "theme_color": "#FAF7F1",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
